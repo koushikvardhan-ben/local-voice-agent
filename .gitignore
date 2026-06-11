@@ -1,0 +1,42 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Distribution / packaging
+build/
+dist/
+wheels/
+*.egg-info/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+.envrc
+
+# Environment files
+.env
+.env.*
+
+# Logs and runtime files
+*.log
+*.pid
+*.sock
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Call recordings and generated audio
+*.wav
+
+# Python dependency locks
+uv.lock
